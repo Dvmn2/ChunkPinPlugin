@@ -1,8 +1,24 @@
 name: ChunkPinPlugin
+description: Keeps chosen chunks permanently delivered to chosen players, beyond the server view distance.
 version: '${version}'
 
 main: net.dvmn2.chunkpinplugin.ChunkPinPlugin
-api-version: '1.21.11'
+api-version: '1.21'
 load: POSTWORLD
+depend: [ packetevents ]
 
 authors: [ DVMN2 ]
+
+permissions:
+  chunkpin.manage:
+    description: Use /chunkpin add, addarea, remove, list and clear
+    default: op
+  chunkpin.reload:
+    description: Use /chunkpin reload
+    default: op
+  chunkpin.admin:
+    description: All administrative ChunkPin permissions
+    default: op
+    children:
+      chunkpin.manage: true
+      chunkpin.reload: true

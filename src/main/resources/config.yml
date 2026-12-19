@@ -1,0 +1,27 @@
+settings:
+  # Plugin message language: "ru", "en" or "auto".
+  # "auto" uses the player's client locale; the console always gets English.
+  language: auto
+
+  # Maximum number of pinned chunks per player (1..4096).
+  # Every pinned chunk also keeps its eight neighbours delivered (see README), so the number of
+  # chunks actually sent can be up to nine times higher.
+  max-pins-per-player: 256
+
+  # View radius announced to a player that has pins in the current world, in chunks (2..127).
+  # Pinned chunks farther than this from the player are not delivered. Players without pins
+  # in the current world keep the normal server radius.
+  max-view-radius-chunks: 64
+
+  # How often the delivery task checks every online player, in ticks (1..100).
+  delivery-interval-ticks: 5
+
+  # Maximum number of chunks started per player on one delivery run (1..32).
+  max-chunks-per-run: 2
+
+  # How often a delivered chunk is sent again to pick up block changes, in seconds (0..86400).
+  # 0 sends every chunk once and never refreshes it.
+  refresh-interval-seconds: 60
+
+  # How often modified pins are written to disk, in seconds (5..3600).
+  save-interval-seconds: 30
