@@ -1,0 +1,8 @@
+name: ChunkPinPlugin
+version: '${version}'
+
+main: net.dvmn2.chunkpinplugin.ChunkPinPlugin
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ DVMN2 ]
